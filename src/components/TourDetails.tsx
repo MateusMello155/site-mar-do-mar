@@ -30,9 +30,6 @@ export default function TourDetails({ onReserve }: Props) {
                   </div>
                 ))}
               </div>
-              <div className='text-black font-semibold mt-4 italic'>
-                <h3>⚠️⚠️ Atenção o roteiro poderá sofrer alterações devido às condições climáticas ou por ordem da Marinha do Brasil.</h3>
-              </div>
             </div>
           </div>
 
@@ -84,8 +81,12 @@ export default function TourDetails({ onReserve }: Props) {
                 <li>Check-in sempre 30 minutos antes do horário do passeio.</li>
                 <li>Taxa de embarque R$: 10,00.</li>
                 <li>Local de embarque: Beira da praia dos anjos ou na nossa agência.</li>
+                <li className='text-black font-semibold italic'> 
+                 ⚠️ Atenção o roteiro poderá sofrer alterações devido às condições climáticas ou por ordem da Marinha do Brasil.
+                </li>
+
               </ul>
-           
+
             </div>
           </aside>
         </div>
