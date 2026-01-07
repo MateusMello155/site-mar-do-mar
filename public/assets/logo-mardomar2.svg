@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="360" viewBox="0 0 300 360">
+  <!-- Gradientes -->
+  <defs>
+    <radialGradient id="waveGrad" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#00BFFF"/>
+      <stop offset="50%" stop-color="#1E90FF"/>
+      <stop offset="100%" stop-color="#4169E1"/>
+    </radialGradient>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4682B4"/>
+      <stop offset="100%" stop-color="#00BFFF"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#40E0D0"/>
+      <stop offset="50%" stop-color="#00CED1"/>
+      <stop offset="100%" stop-color="#20B2AA"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Ondas de fundo -->
+  <path fill="url(#seaGrad)" d="M0 200 Q75 180 150 200 T300 200 L300 360 L0 360 Z"/>
+  <path fill="url(#waveGrad)" d="M0 220 Q90 200 180 220 T300 220 V250 Q210 240 150 245 Q90 250 0 245 Z"/>
+  
+  <!-- Âncora central -->
+  <g fill="#000" stroke="#000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 140 L160 140 L155 200 L145 200 Z"/>
+    <path d="M150 140 Q150 80 150 50 Q155 30 165 30 Q175 30 180 50 Q180 80 180 140"/>
+    <path d="M150 140 L150 260"/>
+    <path d="M130 250 L170 250"/>
+    <path d="M130 250 Q125 240 130 230 Q135 240 130 250"/>
+    <path d="M170 250 Q175 240 170 230 Q165 240 170 250"/>
+  </g>
+  
+  <!-- Lifebuoy/roda do leme ao redor da âncora -->
+  <g stroke="#000" stroke-width="12" stroke-linecap="round" fill="none">
+    <circle cx="150" cy="150" r="70"/>
+    <circle cx="150" cy="150" r="50"/>
+    <!-- Raios da roda -->
+    <line x1="150" y1="90" x2="150" y2="50"/>
+    <line x1="190" y1="110" x2="230" y2="110"/>
+    <line x1="210" y1="150" x2="250" y2="150"/>
+    <line x1="190" y1="190" x2="230" y2="190"/>
+    <line x1="150" y1="210" x2="150" y2="250"/>
+    <line x1="110" y1="190" x2="70" y2="190"/>
+    <line x1="50" y1="150" x2="90" y2="150"/>
+    <line x1="110" y1="110" x2="70" y2="110"/>
+  </g>
+  
+  <!-- Corda do lifebuoy -->
+  <g stroke="#4682B4" stroke-width="20" stroke-linecap="round" fill="none">
+    <circle cx="150" cy="150" r="85"/>
+    <circle cx="150" cy="150" r="65"/>
+  </g>
+  
+  <!-- Pássaros -->
+  <g fill="#000" stroke="#000" stroke-width="3">
+    <path d="M50 100 Q60 90 70 100 Q80 85 90 95"/>
+    <path d="M210 95 Q220 85 230 95 Q240 80 250 90"/>
+  </g>
+  
+  <!-- Ribbon com texto -->
+  <g transform="translate(0,20)">
+    <path fill="url(#ribbonGrad)" stroke="#000" stroke-width="4" d="M40 260 Q80 240 150 240 Q220 240 260 260 Q280 270 260 280 Q220 300 150 300 Q80 300 40 280 Q20 270 40 260 Z"/>
+    <text font-family="serif, Arial" font-size="28" font-weight="bold" fill="#000" text-anchor="middle" x="150" y="270">Mar do Mar I</text>
+  </g>
+</svg>
