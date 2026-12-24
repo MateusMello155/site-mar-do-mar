@@ -1,7 +1,7 @@
 import React from 'react'
 
 export default function Header() {
-  const phoneDigits = '5522997777891'
+  const phoneDigits = '5522997690338'
   const waHref = `https://wa.me/${phoneDigits}?text=${encodeURIComponent('Olá, tenho uma dúvida sobre os passeios')}`
   const insta = 'https://www.instagram.com/mardomar_1/'
 

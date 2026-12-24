@@ -58,6 +58,8 @@ export default function BoatShowcase() {
         <div className="w-full md:w-1/2 text-black/80 flex flex-col items-start">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-6">SOBRE O NOSSO BARCO</h2>
           <ul className="text-lg md:text-xl space-y-2 font-medium">
+            <li className="flex items-center gap-2">✓ <span>2 andares;</span></li>
+            <li className="flex items-center gap-2">✓ <span>Toboágua;</span></li>
             <li className="flex items-center gap-2">✓ <span>Capacidade para {boatTour.capacity} passageiros;</span></li>
             <li className="flex items-center gap-2">✓ <span>Banheiro;</span></li>
             <li className="flex items-center gap-2">✓ <span>Wi-fi;</span></li>

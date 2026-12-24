@@ -52,7 +52,7 @@ export default function ReservationModal({ open, onClose, tour }: Props) {
     const formattedDate = date.split('-').reverse().join('/')
     const message = `Olá, gostaria de reservar o passeio de barco em Arraial do Cabo.\nNome: ${name}\nTelefone: ${phone}\nData: ${formattedDate}\nPessoas: ${people}`
 
-    const href = `https://wa.me/5522997777891?text=${encodeURIComponent(message)}`
+    const href = `https://wa.me/5522997690338?text=${encodeURIComponent(message)}`
     window.open(href, '_blank')
 
     setTimeout(() => {

@@ -11,7 +11,7 @@ export default function Layout({ title, children }: Props) {
   return (
     <div className="min-h-screen bg-white text-gray-900">
       {children}
-      <WhatsAppButton phone="+5522997777891" message="Olá, gostaria de saber mais informações sobre o passeio de barco" />
+      <WhatsAppButton phone="+5522997690338" message="Olá, gostaria de saber mais informações sobre o passeio de barco" />
     </div>
   )
 }

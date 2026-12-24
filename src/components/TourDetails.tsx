@@ -4,7 +4,7 @@ import { boatTour } from '../data/boatTour'
 type Props = { onReserve?: (tour: typeof boatTour) => void }
 
 export default function TourDetails({ onReserve }: Props) {
-  const phoneDigits = '5522997777891'
+  const phoneDigits = '5522997690338'
 
   return (
     <section className="py-16 bg-gradient-to-b from-blue-50 to-white">

@@ -1,7 +1,7 @@
 import React from 'react'
 
 export default function Footer() {
-  const phoneDigits = '5522997777891'
+  const phoneDigits = '5522997690338'
   const waHref = `https://wa.me/${phoneDigits}?text=${encodeURIComponent('Olá, tenho uma dúvida sobre os passeios')}`
   const insta = 'https://www.instagram.com/mardomar_1/'
 
@@ -11,7 +11,7 @@ export default function Footer() {
 
         <div className="text-center">
           <div className="font-semibold mb-2">Contato</div>
-          <div className="text-gray-400">Telefone: <a href={waHref} className="text-white underline">+55 22 99777-7891</a></div>
+          <div className="text-gray-400">Telefone: <a href={waHref} className="text-white underline">+55 22 99769-0338</a></div>
           <div className="text-gray-400">Endereço: Rua Gonçalves Dias, 26, Praia dos Anjos<br />Arraial do Cabo - RJ</div>
         </div>
 
