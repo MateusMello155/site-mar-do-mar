@@ -6,26 +6,26 @@ export default function Footer() {
   const insta = 'https://www.instagram.com/mardomar_1/'
 
   return (
-    <footer className="bg-gray-900 text-white py-10 mt-12">
-      <div className="container mx-auto px-4 flex flex-col md:flex-row flex-wrap items-start justify-between gap-8">
+    <footer className="bg-gray-900 text-white pt-10 pb-24 md:pb-10 mt-12">
+      <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
 
-        <div className="text-center min-w-[200px] flex-1">
+        <div className="text-center">
           <div className="font-semibold mb-2">Contato</div>
           <div className="text-gray-400">Telefone: <a href={waHref} className="text-white underline">+55 22 99777-7891</a></div>
           <div className="text-gray-400">Endereço: Rua Gonçalves Dias, 26, Praia dos Anjos<br />Arraial do Cabo - RJ</div>
         </div>
 
-        <div className="text-center min-w-[200px] flex-1">
+        <div className="text-center">
           <div className="font-semibold mb-2">Formas de Pagamento</div>
           <div className="text-gray-300">Cartões, dinheiro e Pix</div>
         </div>
 
-        <div className="text-center min-w-[200px] flex-1">
+        <div className="text-center">
           <div className="font-semibold mb-2">Siga-nos</div>
-          <div className="flex items-center gap-3 justify-center">
+          <div className="flex flex-wrap items-center gap-3 justify-center">
             <a href={insta} target="_blank" rel="noreferrer" aria-label="Instagram" className="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 px-3 py-2 rounded">
               <img src="/assets/instagram.svg" alt="Instagram" className="h-6 w-6" />
-              <span className="text-sm text-white">@mardomar1</span>
+              <span className="text-sm text-white">@mardomar_1</span>
             </a>
             <a href={waHref} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="inline-flex items-center gap-2 bg-black/50 text-white px-3 py-2 rounded">
               <img src="/assets/whatsapp.svg" alt="WhatsApp" className="h-6 w-6" />

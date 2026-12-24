@@ -51,6 +51,6 @@ O objetivo do site é apresentar informações detalhadas sobre os passeios de b
 
 ## Avaliações (modo estático)
 
-Atualmente o site exibe avaliações estáticas (mock) locais em `src/components/CustomerReviews.tsx`. Caso deseje integração com avaliações reais do Google, é possível implementar mediante configuração de API.
+O site exibe avaliações reais de clientes no Google, copiadas manualmente em `src/components/CustomerReviews.tsx`. Para atualizá-las automaticamente, é possível integrar a API do Google.
 
 ---

@@ -24,3 +24,12 @@ pnpm-debug.log*
 
 .vscode/
 .github/
+
+# Claude Code (config local)
+.claude/
+
+# Vercel
+.vercel/
+
+# env locais
+.env*.local

@@ -4,6 +4,7 @@ export interface BoatTour {
   duration: string;
   capacity: number;
   price: number;
+  boardingFee: number;
   included: string[];
   service: string[];
   schedule: {
@@ -25,6 +26,7 @@ export const boatTour: BoatTour = {
   duration: "4 horas",
   capacity: 45,
   price: 150,
+  boardingFee: 10,
   included: [
     "Água mineral",
     "Refrigerante",
@@ -62,7 +64,7 @@ export const boatTour: BoatTour = {
     },
     {
       title: "Praia do Forno",
-      description: "Praia tranquila com águas calmas e quente.",
+      description: "Praia tranquila com águas calmas e quentes",
       image: '/assets/praia-do-forno.jpg',
       duration: "30 Minutos de mergulho recreativo"
     },

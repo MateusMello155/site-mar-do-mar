@@ -9,7 +9,7 @@ export default function TourDetails({ onReserve }: Props) {
   return (
     <section className="py-16 bg-gradient-to-b from-blue-50 to-white">
       <div className="container mx-auto px-4">
-        <div className="md:grid md:grid-cols-2 gap-8 items-start">
+        <div className="grid md:grid-cols-2 gap-8 items-start">
           <div className="space-y-6">
             <div>
               <h3 className="text-2xl font-bold mb-4">Roteiro</h3>
@@ -42,6 +42,7 @@ export default function TourDetails({ onReserve }: Props) {
             <div className="mb-4">
               <div className="text-sm text-gray-500">Preço</div>
               <div className="text-3xl font-extrabold text-green-600">R$ {boatTour.price} <span className="text-sm text-gray-500 font-normal">/pessoa</span></div>
+              <div className="text-sm text-gray-600 mt-1">+ R$ {boatTour.boardingFee} de taxa de embarque</div>
             </div>
 
             <div className="mb-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -79,7 +80,7 @@ export default function TourDetails({ onReserve }: Props) {
                 <li>Crianças de 0 a 4 anos não pagam.</li>
                 <li>Crianças de 5 a 9 anos pagam meia.</li>
                 <li>Check-in sempre 30 minutos antes do horário do passeio.</li>
-                <li>Taxa de embarque R$: 10,00.</li>
+                <li>Taxa de embarque R$ {boatTour.boardingFee},00.</li>
                 <li>Local de embarque: Beira da praia dos anjos ou na nossa agência.</li>
                 <li className='text-black font-semibold italic'> 
                  ⚠️ Atenção o roteiro poderá sofrer alterações devido às condições climáticas ou por ordem da Marinha do Brasil.

@@ -9,6 +9,7 @@ import CustomerReviews from '../components/CustomerReviews'
 import BoatInfo from '../components/BoatInfo'
 import BeachGallery from '../components/BeachGallery'
 import BoatShowcase from '../components/BoatShowcase'
+import { boatTour } from '../data/boatTour'
 
 export default function Home() {
   const [isReservationOpen, setReservationOpen] = useState(false)
@@ -17,7 +18,7 @@ export default function Home() {
   return (
     <Layout title="Mar do Mar - Passeio de Barco em Arraial do Cabo">
       <Header />
-      <Hero />
+      <Hero onReserve={() => { setSelectedTour(boatTour); setReservationOpen(true) }} />
       <TourDetails onReserve={(tour) => { setSelectedTour(tour); setReservationOpen(true) }} />
       <BeachGallery />
       <BoatShowcase />
@@ -42,7 +43,7 @@ export default function Home() {
             <button
               type="button"
               onClick={() => setReservationOpen(true)}
-              className="bg-blue-600 text-white px-8 py-3 rounded-full font-bold text-base hover:bg-blue-50 transition-all transform hover:scale-105 shadow-xl"
+              className="bg-blue-600 text-white px-8 py-3 rounded-full font-bold text-base hover:bg-blue-700 transition-all transform hover:scale-105 shadow-xl"
             >
               Quero Viver Essa Experiência!
             </button>
